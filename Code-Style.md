@@ -1,6 +1,6 @@
-## 📃 Code Style
+# 📃 Code Style
 
-- Backend
+## Backend
 ```
 black . && isort . && flake8
 ```
@@ -9,7 +9,7 @@ python manage.py test
 ```
 
 ---
-- Frontend
+## Frontend
 ```
 npm run fix:js && npm run fix:css
 ```
