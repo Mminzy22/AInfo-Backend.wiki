@@ -46,39 +46,7 @@ git commit -m "🐛 Fix: 로그인 시 비밀번호 검증 오류 수정"
 git commit -m "🔥 Remove: 사용되지 않는 함수 삭제"
 git commit -m "📝 Docs: README.md 업데이트"
 </code></pre>
-<hr>
-<h2>📌 Git 기본 규칙</h2>
-<h3><strong>1️⃣ <code inline="">main</code> 브랜치는 직접 수정하지 않는다.</strong></h3>
-<ul>
-<li>
-<p><code inline="">main</code>은 배포용 브랜치 → <strong>항상 기능별 브랜치에서 작업</strong></p>
-</li>
-</ul>
-<h3><strong>2️⃣ 기능별 브랜치 생성</strong></h3>
-<pre><code class="language-bash">git switch -c feature/기능명
-</code></pre>
-<h3><strong>3️⃣ 기능 개발 후 커밋 &amp; push</strong></h3>
-<pre><code class="language-bash">git add .
-git commit -m "✨ Feature: 새로운 기능 추가"
-git push origin feature/기능명
-</code></pre>
-<h3><strong>4️⃣ 최신 <code inline="">main</code> 반영하기</strong></h3>
-<pre><code class="language-bash">git switch main
-git pull
-git switch feature/기능명
-git merge main
-</code></pre>
-<h3><strong>5️⃣ 충돌 해결 후 커밋 &amp; 푸시</strong></h3>
-<pre><code class="language-bash">git add .
-git commit -m "🐛 Fix: 충돌 해결"
-git push
-</code></pre>
-<h3><strong>6️⃣ Pull Request(PR) 요청</strong></h3>
-<ul>
-<li>
-<p>GitHub에서 PR 생성 → 팀원 검토 후 merge 🚀</p>
-</li>
-</ul>
+
 </body></html><!--EndFragment-->
 </body>
 </html>
