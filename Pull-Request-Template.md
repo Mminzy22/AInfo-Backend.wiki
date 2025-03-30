@@ -1,3 +1,5 @@
+## 📃 Pull Request Template
+
 ```
 ## 관련 이슈
 - 이슈번호(없을 시 생략)
