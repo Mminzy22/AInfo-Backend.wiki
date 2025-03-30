@@ -1,6 +1,5 @@
 <html>
 <body>
-<hr>
 <h1>🎯 Git Commit 규칙</h1>
 <h2>📌 커밋 메시지 작성 형식</h2>
 <pre><code>&lt;이모지&gt; &lt;태그&gt;: &lt;설명&gt;
@@ -80,7 +79,6 @@ git push
 <p>GitHub에서 PR 생성 → 팀원 검토 후 merge 🚀</p>
 </li>
 </ul>
-<hr>
 </body></html><!--EndFragment-->
 </body>
 </html>
