@@ -13,4 +13,4 @@ Git 규칙부터 협업 가이드, 개발 환경 설정 등 백엔드 관련 내
 
 ---
 
-💡 궁금한 사항은 [Issues 탭](https://github.com/Mminzy22/AInfo-Backend/issues) 에 문의해주세요.
+💡 궁금한 사항은 [Discussions 탭](https://github.com/Mminzy22/AInfo-Backend/discussions) 또는 [Issues 탭](https://github.com/Mminzy22/AInfo-Backend/issues) 에 문의해주세요.
